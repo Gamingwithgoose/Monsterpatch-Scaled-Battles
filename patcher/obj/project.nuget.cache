@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "Dd7P/z9Ct7E=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\maver\\OneDrive\\Desktop\\Monsterpatch-Enemy-Scaling\\patcher\\Patcher.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\maver\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\maver\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net472\\1.0.3\\microsoft.netframework.referenceassemblies.net472.1.0.3.nupkg.sha512",
+    "C:\\Users\\maver\\.nuget\\packages\\mono.cecil\\0.11.5\\mono.cecil.0.11.5.nupkg.sha512"
+  ],
+  "logs": []
+}

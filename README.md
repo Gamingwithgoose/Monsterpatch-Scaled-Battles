@@ -1,0 +1,4 @@
+# Monsterpatch Enemy Scaling
+Experimental BepInEx Mono.Cecil preloader patcher and runtime helper. Build with build.bat, then merge release/BepInEx into the game folder. Configuration is generated on first trainer battle. Remove both patcher and runtime DLLs to uninstall. Remove any old v0.1.0 plugin DLL before installing. Trainer-only SetEnemyTeam hook; wild encounters are not patched. Uses strongest player MoN, preserves enemy level gaps where possible, never lowers levels, cap 100. Missing party slots add levels and HP/attack/magic/defense/resistance, not speed. Native evolution routine. Random valid passive held items, with category chances. Archwizard category takes priority over boss. Trainer ID 1 protected by default. Grunts share regular wizard setting. Experimental: scripted teams and stat persistence require in-game testing. Check BepInEx LogOutput.log for per-MoN diagnostics. Back up saves before testing.
+
+

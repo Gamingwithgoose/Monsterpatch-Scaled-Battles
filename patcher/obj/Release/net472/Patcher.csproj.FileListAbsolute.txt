@@ -1,0 +1,14 @@
+C:\Users\maver\OneDrive\Desktop\Monsterpatch-Enemy-Scaling\patcher\bin\Release\net472\Monsterpatch_EnemyScaling_Patcher.dll
+C:\Users\maver\OneDrive\Desktop\Monsterpatch-Enemy-Scaling\patcher\bin\Release\net472\Monsterpatch_EnemyScaling_Patcher.pdb
+C:\Users\maver\OneDrive\Desktop\Monsterpatch-Enemy-Scaling\patcher\bin\Release\net472\Mono.Cecil.Mdb.dll
+C:\Users\maver\OneDrive\Desktop\Monsterpatch-Enemy-Scaling\patcher\bin\Release\net472\Mono.Cecil.Pdb.dll
+C:\Users\maver\OneDrive\Desktop\Monsterpatch-Enemy-Scaling\patcher\bin\Release\net472\Mono.Cecil.Rocks.dll
+C:\Users\maver\OneDrive\Desktop\Monsterpatch-Enemy-Scaling\patcher\bin\Release\net472\Mono.Cecil.dll
+C:\Users\maver\OneDrive\Desktop\Monsterpatch-Enemy-Scaling\patcher\obj\Release\net472\Patcher.csproj.AssemblyReference.cache
+C:\Users\maver\OneDrive\Desktop\Monsterpatch-Enemy-Scaling\patcher\obj\Release\net472\Patcher.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maver\OneDrive\Desktop\Monsterpatch-Enemy-Scaling\patcher\obj\Release\net472\Patcher.AssemblyInfoInputs.cache
+C:\Users\maver\OneDrive\Desktop\Monsterpatch-Enemy-Scaling\patcher\obj\Release\net472\Patcher.AssemblyInfo.cs
+C:\Users\maver\OneDrive\Desktop\Monsterpatch-Enemy-Scaling\patcher\obj\Release\net472\Patcher.csproj.CoreCompileInputs.cache
+C:\Users\maver\OneDrive\Desktop\Monsterpatch-Enemy-Scaling\patcher\obj\Release\net472\Patcher.csproj.Up2Date
+C:\Users\maver\OneDrive\Desktop\Monsterpatch-Enemy-Scaling\patcher\obj\Release\net472\Monsterpatch_EnemyScaling_Patcher.dll
+C:\Users\maver\OneDrive\Desktop\Monsterpatch-Enemy-Scaling\patcher\obj\Release\net472\Monsterpatch_EnemyScaling_Patcher.pdb
